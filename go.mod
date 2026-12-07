@@ -3,13 +3,13 @@ module github.com/cloudfoundry/disaster-recovery-acceptance-tests
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/routing-api v0.24.0
+	code.cloudfoundry.org/routing-api v0.25.0
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
 )
 
 require (
-	code.cloudfoundry.org/cfhttp/v2 v2.104.0 // indirect
+	code.cloudfoundry.org/cfhttp/v2 v2.105.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bmizerany/pat v0.0.0-20210406213842-e4b6760bdd6f // indirect
 	github.com/go-logr/logr v1.4.4 // indirect

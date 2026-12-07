@@ -1,7 +1,7 @@
-code.cloudfoundry.org/cfhttp/v2 v2.104.0 h1:hJ6FGgBsBTg9ZhmU51gox+ioGhQljaLCjOcgGydQ4mc=
-code.cloudfoundry.org/cfhttp/v2 v2.104.0/go.mod h1:e80bG1DtWUxQJDIsII7gCbTMfjhBfTHfDb9AVq9pDKQ=
-code.cloudfoundry.org/routing-api v0.24.0 h1:iabz6kml0KyYp/O3cTVWaNTE2ksv7s8Llp9eV1zWKss=
-code.cloudfoundry.org/routing-api v0.24.0/go.mod h1:k/1SzD2WxzSUSDyVx0LUSKq4qXSfdZH+9P7eynvZ2O4=
+code.cloudfoundry.org/cfhttp/v2 v2.105.0 h1:yyZnVLS0VyxruG1Bc1iMo8BQaJZX5wL0B3AwQZF0XSw=
+code.cloudfoundry.org/cfhttp/v2 v2.105.0/go.mod h1:A3nYsrATypmqbfvrxi8QN9N7ZnfZtl7JtuAYTBq3SfI=
+code.cloudfoundry.org/routing-api v0.25.0 h1:93HVW1+Y+PMCXVmSfI2a+yCmUJxJCc9d5rN6R4e9GVs=
+code.cloudfoundry.org/routing-api v0.25.0/go.mod h1:16WhuGH0vYvJHGsc0lCogotZ0nU1QEeb8XPKl2iLtZM=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/bmizerany/pat v0.0.0-20210406213842-e4b6760bdd6f h1:gOO/tNZMjjvTKZWpY7YnXC72ULNLErRtp94LountVE8=
