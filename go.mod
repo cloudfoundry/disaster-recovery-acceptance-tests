@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	code.cloudfoundry.org/routing-api v0.24.0
 	github.com/onsi/ginkgo/v2 v2.34.0
-	github.com/onsi/gomega v1.44.0
+	github.com/onsi/gomega v1.45.0
 )
 
 require (
